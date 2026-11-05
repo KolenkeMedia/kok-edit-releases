@@ -1,0 +1,34 @@
+{
+  "version": "1.3.0",
+  "channel": "test",
+  "date": "2026-11-05T06:11:43.332Z",
+  "notes": [
+    "ИИ (моменты, тизер, YouTube, корректура и перевод субтитров) — через сервер kök, без своего ключа Claude; баланс ИИ в часах материала",
+    "Паузы: точные вырезы по кадрам, режутся все дорожки",
+    "Нарезки и тизер звучат обработанным звуком",
+    "Результаты ИИ-моментов, тизера и YouTube больше не стирают друг друга",
+    "Локальный Whisper больше не зависает на ~35%"
+  ],
+  "restart": true,
+  "components": {
+    "ffmpeg": {
+      "key": "10a2e045a898beb6db89abb7b4daa6043ab3231ffe536262801c03b879f7250c",
+      "url": "https://raw.githubusercontent.com/KolenkeMedia/kok-edit-releases/main/files/ffmpeg-10a2e045a8.zip",
+      "sha256": "3414860c0523866b3117edcaa9756e7715e220784c223a71c7236f43c1ad563d",
+      "size": 57857487
+    },
+    "whisper": {
+      "key": "086bf8d237ac0dadc8ae54af069ed3517329d3346ef39130151332d3a91f6d61",
+      "url": "https://raw.githubusercontent.com/KolenkeMedia/kok-edit-releases/main/files/whisper-086bf8d237.zip",
+      "sha256": "743572b080eafd6069e4bd64ad73f6c94a9c542e6018f871aac8dc1925f473b1",
+      "size": 3563629
+    },
+    "core": {
+      "key": "4d25c0a4e900f93fdfba8a5c00e315569bdfcf2d009127938b2ffe657e3237ea",
+      "url": "https://raw.githubusercontent.com/KolenkeMedia/kok-edit-releases/main/files/core-1.3.0.zip",
+      "sha256": "780bfbe120f38b258a7524e066ff9da01114f093f615df5acf9f66ea0cf3a94e",
+      "size": 132463,
+      "files": 33
+    }
+  }
+}
