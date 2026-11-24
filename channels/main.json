@@ -1,8 +1,8 @@
 {
-  "version": "1.2.6",
-  "tag": "v1.2.6",
-  "release": "https://raw.githubusercontent.com/KolenkeMedia/kok-edit-releases/main/versions/v1.2.6/release.json",
-  "sig": "https://raw.githubusercontent.com/KolenkeMedia/kok-edit-releases/main/versions/v1.2.6/release.sig",
-  "date": "2026-10-28T13:23:39.619Z",
-  "promotedAt": "2026-10-28T13:29:25.982Z"
+  "version": "1.4.0",
+  "tag": "v1.4.0",
+  "release": "https://raw.githubusercontent.com/KolenkeMedia/kok-edit-releases/main/versions/v1.4.0/release.json",
+  "sig": "https://raw.githubusercontent.com/KolenkeMedia/kok-edit-releases/main/versions/v1.4.0/release.sig",
+  "date": "2026-11-24T11:12:26.752Z",
+  "promotedAt": "2026-11-24T11:12:39.077Z"
 }
