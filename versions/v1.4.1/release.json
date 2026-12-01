@@ -1,0 +1,31 @@
+{
+  "version": "1.4.1",
+  "channel": "test",
+  "date": "2026-12-01T08:20:45.797Z",
+  "notes": [
+    "Субтитры: одна строка, до 4 слов, разбивка по смыслу (русский и казахский)",
+    "Предлоги и частицы не висят в конце титра"
+  ],
+  "restart": false,
+  "components": {
+    "ffmpeg": {
+      "key": "10a2e045a898beb6db89abb7b4daa6043ab3231ffe536262801c03b879f7250c",
+      "url": "https://raw.githubusercontent.com/KolenkeMedia/kok-edit-releases/main/files/ffmpeg-10a2e045a8.zip",
+      "sha256": "3414860c0523866b3117edcaa9756e7715e220784c223a71c7236f43c1ad563d",
+      "size": 57857487
+    },
+    "whisper": {
+      "key": "086bf8d237ac0dadc8ae54af069ed3517329d3346ef39130151332d3a91f6d61",
+      "url": "https://raw.githubusercontent.com/KolenkeMedia/kok-edit-releases/main/files/whisper-086bf8d237.zip",
+      "sha256": "743572b080eafd6069e4bd64ad73f6c94a9c542e6018f871aac8dc1925f473b1",
+      "size": 3563629
+    },
+    "core": {
+      "key": "fcfe43a5ea6a864bbb00de8e8a9abc263d921aa55910469f0dd6b1f0ade016fc",
+      "url": "https://raw.githubusercontent.com/KolenkeMedia/kok-edit-releases/main/files/core-1.4.1.zip",
+      "sha256": "f702a563cd5cea9f47ed81b9838c90b4e1a22def5d66245115e7bdf1848c7437",
+      "size": 718782,
+      "files": 43
+    }
+  }
+}
